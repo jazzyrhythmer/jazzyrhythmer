@@ -60,21 +60,52 @@ JAZZY OS and RHYTHMER OS are available as separate early beta builds for the SMK
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/96ecee05a2797ab9102f9e5f8f0dcd0c42162f2e/assets/apps/jr-audio-software-logo-chalk.svg"><img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/96ecee05a2797ab9102f9e5f8f0dcd0c42162f2e/assets/apps/jr-audio-software-logo-ink.svg" width="360" alt="JR Audio Software"></picture></h2>
 
-**Expected in 2027.** All JR apps below are planned for 2027. Join [Studio Notes](https://jazzyrhythmer.github.io/index.html#notes) for previews and release news.
+Explore the [JR Audio Software catalog](https://jazzyrhythmer.github.io/software.html). Join [Studio Notes](https://jazzyrhythmer.github.io/#notes) for previews and release news.
+
+### Instruments
 
 | | Project | The idea |
 | --- | --- | --- |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/c9e8736c81d4201852d3d23d9098cee6fe5b910e/assets/apps/icon-jr-acid.png" width="56" alt="JR ACID">](https://jazzyrhythmer.github.io/software.html#jr-acid) | **[JR ACID](https://jazzyrhythmer.github.io/software.html#jr-acid)**<br>Generative acid instrument<br>EXPECTED 2027 | Generate a squelchy bassline, lock your favorite steps, and mutate the rest. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/750bfb84ed085d54ae599d617992be5f5672a00c/assets/apps/icon-jr-fx.png" width="56" alt="JR FX">](https://jazzyrhythmer.github.io/software.html#jr-fx) | **[JR FX](https://jazzyrhythmer.github.io/software.html#jr-fx)**<br>Performance effects<br>EXPECTED 2027 | Turn loops into live performances with hands-on pads and expressive effects. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/70cfee831c8c26fe894bc450a17ddf2fa6f115b1/assets/apps/icon-jr-emul.png" width="56" alt="JR EMUL">](https://jazzyrhythmer.github.io/software.html#jr-emul) | **[JR EMUL](https://jazzyrhythmer.github.io/software.html#jr-emul)**<br>Sampler Colour & Vinyl Effects<br>EXPECTED 2027 | **A little character goes a long way.** Give your sounds the colour and punch of vintage samplers, with vinyl simulation for extra character. Combine two processors to find your own texture. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/70cfee831c8c26fe894bc450a17ddf2fa6f115b1/assets/apps/icon-jr-shape.png" width="56" alt="JR SHAPE">](https://jazzyrhythmer.github.io/software.html#jr-shape) | **[JR SHAPE](https://jazzyrhythmer.github.io/software.html#jr-shape)**<br>Sequenced & Granular Effects<br>EXPECTED 2027 | **Draw the movement. Play the changes.** Step-sequence the movement of your effects. Draw curves for filters, volume and granular textures, then play your variations with performance pads. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/6cda70078d98ba4a4e6b65b0ce2fa5f21260f010/assets/apps/icon-jr-flow.svg" width="56" alt="JR FLOW">](https://jazzyrhythmer.github.io/jr-flow.html) | **[JR FLOW](https://jazzyrhythmer.github.io/jr-flow.html)**<br>Audio & MIDI Host<br>EXPECTED 2027 | **All your sounds. A little more connected.** Connect instruments, shape effects and catch the moment it all clicks. A mixer for ideas that want to play together. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/c9e8736c81d4201852d3d23d9098cee6fe5b910e/assets/apps/icon-jr-chord.svg" width="56" alt="JR CHORD">](https://jazzyrhythmer.github.io/jr-chord.html) | **[JR CHORD](https://jazzyrhythmer.github.io/jr-chord.html)**<br>MIDI Chord Performance & Sequencing<br>EXPECTED 2027 | **Find a chord. Change the mood.** Play rich MIDI chords, shape a progression and turn it into a sequence. Give your instruments a new direction. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/c9e8736c81d4201852d3d23d9098cee6fe5b910e/assets/apps/icon-jr-trek.png" width="56" alt="JR TREK">](https://jazzyrhythmer.github.io/software.html#jr-trek) | **[JR TREK](https://jazzyrhythmer.github.io/software.html#jr-trek)**<br>Generative MIDI sequencer<br>EXPECTED 2027 | Generate evolving MIDI patterns for the instruments you already play. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/c9e8736c81d4201852d3d23d9098cee6fe5b910e/assets/apps/icon-jr-smpl.png" width="56" alt="JR SMPL">](https://jazzyrhythmer.github.io/software.html#jr-smpl) | **[JR SMPL](https://jazzyrhythmer.github.io/software.html#jr-smpl)**<br>Pad sampler<br>EXPECTED 2027 | Vintage sampling workflow. Fresh ideas. Chop it, tap it, make a classic. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/c9e8736c81d4201852d3d23d9098cee6fe5b910e/assets/apps/icon-jr-draw.png" width="56" alt="JR DRAW">](https://jazzyrhythmer.github.io/software.html#jr-draw) | **[JR DRAW](https://jazzyrhythmer.github.io/software.html#jr-draw)**<br>Drawing instrument<br>EXPECTED 2027 | Sketch a line and hear it become a playable musical phrase. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/c9e8736c81d4201852d3d23d9098cee6fe5b910e/assets/apps/icon-jr-rytm.png" width="56" alt="JR RYTM">](https://jazzyrhythmer.github.io/software.html#jr-rytm) | **[JR RYTM](https://jazzyrhythmer.github.io/software.html#jr-rytm)**<br>Performance groovebox<br>EXPECTED 2027 | Build a beat and bend it live with scenes and performance controls. |
-| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/750bfb84ed085d54ae599d617992be5f5672a00c/assets/apps/icon-jr-play.png" width="56" alt="JR PLAY">](https://jazzyrhythmer.github.io/software.html#jr-play) | **[JR PLAY](https://jazzyrhythmer.github.io/software.html#jr-play)**<br>Pattern-to-song workstation<br>EXPECTED 2027 | Start with a loop and turn it into a song. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-acid.png" width="56" alt="JR ACID">](https://jazzyrhythmer.github.io/jr-acid/) | **[JR ACID](https://jazzyrhythmer.github.io/jr-acid/)**<br>Generative Acid Instrument<br>Launch in preparation | Generate a squelchy bassline, lock your favorite steps, and mutate the rest. |
+
+### Effects
+
+| | Project | The idea |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-fx.png" width="56" alt="JR FX">](https://jazzyrhythmer.github.io/jr-fx/) | **[JR FX](https://jazzyrhythmer.github.io/jr-fx/)**<br>Performance Effects<br>Launch in preparation | Turn loops into live performances with hands-on pads and expressive effects. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-emul.png" width="56" alt="JR EMUL">](https://jazzyrhythmer.github.io/jr-emul/) | **[JR EMUL](https://jazzyrhythmer.github.io/jr-emul/)**<br>Sampler Colour & Vinyl Effects<br>Expected 2027 | Combine six sampler-inspired models and vinyl simulation in a two-slot rack, then finish with an output filter, compressor and limiter. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-reverb.png" width="56" alt="JR REVERB">](https://jazzyrhythmer.github.io/jr-reverb/) | **[JR REVERB](https://jazzyrhythmer.github.io/jr-reverb/)**<br>Vintage Reverb<br>Launch in preparation | From tight rooms to long, moving halls. Choose from 27 reverb modes and shape the tail. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-echo.png" width="56" alt="JR ECHO">](https://jazzyrhythmer.github.io/jr-echo/) | **[JR ECHO](https://jazzyrhythmer.github.io/jr-echo/)**<br>Frequency-Shifting Echo<br>Launch in preparation | Frequency-shifted repeats that can climb, drift downward or pull apart in stereo. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-delay.png" width="56" alt="JR DELAY">](https://jazzyrhythmer.github.io/jr-delay/) | **[JR DELAY](https://jazzyrhythmer.github.io/jr-delay/)**<br>Rhythmic & Vintage Delay<br>Launch in preparation | Clean, tape, BBD and stereo delays with tempo sync and a COLOR control for shaping the repeats. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-shape.png" width="56" alt="JR SHAPE">](https://jazzyrhythmer.github.io/software.html#jr-shape) | **[JR SHAPE](https://jazzyrhythmer.github.io/software.html#jr-shape)**<br>Sequenced & Granular Effects<br>Expected 2027 | Step-sequence the movement of your effects. Draw curves for filters, volume and granular textures, then play your variations with performance pads. |
+
+### Mixing & Routing
+
+| | Project | The idea |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-flow.png" width="56" alt="JR FLOW">](https://jazzyrhythmer.github.io/jr-flow.html) | **[JR FLOW](https://jazzyrhythmer.github.io/jr-flow.html)**<br>Audio & MIDI Host<br>Expected 2027 | Connect instruments, shape effects and catch the moment it all clicks. A mixer for ideas that want to play together. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-link.png" width="56" alt="JR LINK">](https://jazzyrhythmer.github.io/software.html#jr-link) | **[JR LINK](https://jazzyrhythmer.github.io/software.html#jr-link)**<br>DAW Remote Control<br>In development | Launch clips, play pads and control the mixer and devices in Ableton Live 12 over Wi-Fi from your iPhone or iPad. |
+
+### MIDI & Sequencing
+
+| | Project | The idea |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-chord.png" width="56" alt="JR CHORD">](https://jazzyrhythmer.github.io/jr-chord.html) | **[JR CHORD](https://jazzyrhythmer.github.io/jr-chord.html)**<br>MIDI Chord Performance & Sequencing<br>Expected 2027 | Play rich MIDI chords, shape a progression and turn it into a sequence. Give your instruments a new direction. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-trek.png" width="56" alt="JR TREK">](https://jazzyrhythmer.github.io/software.html#jr-trek) | **[JR TREK](https://jazzyrhythmer.github.io/software.html#jr-trek)**<br>Generative MIDI Sequencer<br>Expected 2027 | Generate evolving MIDI patterns for the instruments you already play. |
+
+### Sampling
+
+| | Project | The idea |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-smpl.png" width="56" alt="JR SMPL">](https://jazzyrhythmer.github.io/software.html#jr-smpl) | **[JR SMPL](https://jazzyrhythmer.github.io/software.html#jr-smpl)**<br>Pad Sampler<br>Expected 2027 | Vintage sampling workflow. Fresh ideas. Chop it, tap it, make a classic. |
+
+### Grooveboxes & Composition
+
+| | Project | The idea |
+| --- | --- | --- |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-draw.png" width="56" alt="JR DRAW">](https://jazzyrhythmer.github.io/software.html#jr-draw) | **[JR DRAW](https://jazzyrhythmer.github.io/software.html#jr-draw)**<br>Drawing Instrument<br>Expected 2027 | Sketch a line and hear it become a playable musical phrase. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-rytm.png" width="56" alt="JR RYTM">](https://jazzyrhythmer.github.io/software.html#jr-rytm) | **[JR RYTM](https://jazzyrhythmer.github.io/software.html#jr-rytm)**<br>Performance Groovebox<br>Expected 2027 | Build a beat and bend it live with scenes and performance controls. |
+| [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-play.png" width="56" alt="JR PLAY">](https://jazzyrhythmer.github.io/software.html#jr-play) | **[JR PLAY](https://jazzyrhythmer.github.io/software.html#jr-play)**<br>Pattern-To-Song Workstation<br>Expected 2027 | Start with a loop and turn it into a song. |
 
 [Explore the software](https://jazzyrhythmer.github.io/software.html) · [Get launch news](https://jazzyrhythmer.github.io/#notes)
 
