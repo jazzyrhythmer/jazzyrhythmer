@@ -58,7 +58,7 @@ Built on [Melodee](https://github.com/keremimo/melodee) by Kerem Kiliç (Ellic S
 
 **Four samples. That swing.** A lo-fi sampler for the FM-1: chop four samples on the device, sequence every step and swing it the MPC3000 way, from 50 to 75 % on a 96 PPQN grid. Based on [Hortator](https://deadactive.github.io/hortator/) by DEADACTIVE.
 
-[Explore & Manual](https://jazzyrhythmer.github.io/fmpc3000/) · [Install](https://jazzyrhythmer.github.io/fmpc3000/#get-started) · [Source](https://github.com/jazzyrhythmer/fmpc3000)
+[Explore & Manual](https://jazzyrhythmer.github.io/fmpc3000/) · [Install](https://jazzyrhythmer.github.io/fmpc3000/#start) · [Source](https://github.com/jazzyrhythmer/fmpc3000)
 
 ### Also for M-VAVE SMK-37 Pro
 
