@@ -52,6 +52,14 @@ Built on [Melodee](https://github.com/keremimo/melodee) by Kerem Kiliç (Ellic S
 
 [Watch the update](https://www.youtube.com/watch?v=98T8jz5DHV4) · [Explore & Guide](https://jazzyrhythmer.github.io/rhythmer/) · [Play](https://jazzyrhythmer.github.io/rhythmer/#play) · [Install](https://jazzyrhythmer.github.io/rhythmer/installer/) · [Source](https://github.com/jazzyrhythmer/rhythmer)
 
+### FMPC3000
+
+<a href="https://jazzyrhythmer.github.io/fmpc3000/"><img src="assets/fmpc3000.png" width="240" alt="FMPC3000 start screen in MPC blue with a sixteen-pad grid, yellow pads and the FMPC3000 wordmark"></a>
+
+**Four samples. That swing.** A lo-fi sampler for the FM-1: chop four samples on the device, sequence every step and swing it the MPC3000 way, from 50 to 75 % on a 96 PPQN grid. Based on [Hortator](https://deadactive.github.io/hortator/) by DEADACTIVE.
+
+[Explore & Manual](https://jazzyrhythmer.github.io/fmpc3000/) · [Install](https://jazzyrhythmer.github.io/fmpc3000/#get-started) · [Source](https://github.com/jazzyrhythmer/fmpc3000)
+
 ### Also for M-VAVE SMK-37 Pro
 
 JAZZY OS and RHYTHMER OS are available as separate early beta builds for the SMK-37 Pro. Explore synth engines and presets with JAZZY, or build grooves with RHYTHMER's drum kits, pattern generation and live break manipulation.
