@@ -92,6 +92,7 @@ Explore the [JR Audio Software catalog](https://jazzyrhythmer.github.io/software
 | | Project | The idea |
 | --- | --- | --- |
 | [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-flow.png" width="56" alt="JR FLOW">](https://jazzyrhythmer.github.io/jr-flow.html) | **[JR FLOW](https://jazzyrhythmer.github.io/jr-flow.html)**<br>Audio & MIDI Host<br>Expected 2027 | Connect instruments, shape effects and catch the moment it all clicks. A mixer for ideas that want to play together. |
+| [<img src="assets/apps/icon-jr-master.png" width="56" alt="JR MASTER">](https://jazzyrhythmer.github.io/jr-master.html) | **[JR MASTER](https://jazzyrhythmer.github.io/jr-master.html)**<br>Stereo Mastering<br>In development | Master a stereo mix with Learn, shape its tone and width, and compare versions at matched levels. |
 | [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-link.png" width="56" alt="JR LINK">](https://jazzyrhythmer.github.io/jr-link.html) | **[JR LINK](https://jazzyrhythmer.github.io/jr-link.html)**<br>DAW Remote Control<br>In development | Launch clips, play pads and control the mixer and devices in Ableton Live 12 over Wi-Fi from your iPhone or iPad. |
 
 ### MIDI & Sequencing
@@ -105,6 +106,7 @@ Explore the [JR Audio Software catalog](https://jazzyrhythmer.github.io/software
 
 | | Project | The idea |
 | --- | --- | --- |
+| [<img src="assets/apps/icon-jr-stem.png" width="56" alt="JR STEM">](https://jazzyrhythmer.github.io/jr-stem.html) | **[JR STEM](https://jazzyrhythmer.github.io/jr-stem.html)**<br>Stem Separation &amp; Sampling<br>Launch in preparation | Isolate vocals, drums, bass and other sounds, then chop a custom mix into playable samples. |
 | [<img src="https://raw.githubusercontent.com/jazzyrhythmer/jazzyrhythmer/f5b7e68c7e94b125766cb215f3f5fa8bb5805ada/assets/apps/icon-jr-smpl.png" width="56" alt="JR SMPL">](https://jazzyrhythmer.github.io/software.html#jr-smpl) | **[JR SMPL](https://jazzyrhythmer.github.io/software.html#jr-smpl)**<br>Pad Sampler<br>Expected 2027 | Vintage sampling workflow. Fresh ideas. Chop it, tap it, make a classic. |
 
 ### Grooveboxes & Composition
