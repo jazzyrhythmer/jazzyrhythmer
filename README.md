@@ -26,7 +26,7 @@ Mac: Apple Silicon / macOS 13+ / AU, VST2 and VST3. Windows: Windows 10/11 x64 /
 
 **Your MPC Sample. A wider world of sound and groove.**
 
-An unofficial, free and open-source groovebox environment for Jungle, Techno, House & IDM: 22 plug-in entries, 36 Rhythmer Kits and 2,888 factory sound selections across 27 source views (including kit voices and shared Acid choices), hands-on sound design, GEN, Acid and Break workflows.
+A free, open-source fork of Melodee by Kerem Kiliç (Ellic Studio) for Jungle, Techno, House & IDM. Explore 26 engine entries, 70 Rhythmer Kits and 3,896 factory sound selections across 34 source views. [Watch the 0.5.0 walkthrough](https://jazzyrhythmer.github.io/mpc-sample/#update-050).
 
 [![RHYTHMER OS startup](assets/mpc-sample.png)](https://jazzyrhythmer.github.io/mpc-sample/)
 
